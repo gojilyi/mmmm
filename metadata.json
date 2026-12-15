@@ -1,0 +1,6 @@
+{
+  "name": "بصيرة — منصة التربية البصرية وكشف التضليل الرقمي",
+  "description": "منصة عربية تفاعلية للتربية البصرية وتحليل الصور وكشف التضليل الرقمي والذكاء الاصطناعي بأسلوب Material Design 3.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
